@@ -1,75 +1,373 @@
-# Datenschutzerklärung / Privacy Policy — KlarPass
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Datenschutzerklärung / Privacy Policy — KlarPass</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --code-bg: #f1f5f9;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
 
-*Stand / Last updated: 2026-12-16*
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --text: #f1f5f9;
+        --text-muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #60a5fa;
+        --accent-hover: #93c5fd;
+        --accent-soft: rgba(96, 165, 250, 0.12);
+        --code-bg: #1e293b;
+        --shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+      }
+    }
 
----
+    * {
+      box-sizing: border-box;
+    }
 
-## Deutsch (Datenschutzerklärung)
+    html {
+      scroll-behavior: smooth;
+    }
 
-### 1. Verantwortlicher und Kontakt
-**KlarPass** ist eine unabhängige Lern- und Prüfungs­vorbereitungs-App für den *Einbürgerungstest* / Test *Leben in Deutschland*.
-KlarPass steht in keiner Verbindung zum Bundesamt für Migration und Flüchtlinge (BAMF) oder einer anderen staatlichen Behörde. Offizielle Informationen finden Sie unter [https://www.bamf.de/](https://www.bamf.de/).
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
 
-Bei Fragen zum Datenschutz erreichen Sie uns unter:
-**E-Mail:** `contact.torqo@gmail.com`
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
 
-### 2. Offline-Datenspeicherung auf Ihrem Gerät
-KlarPass funktioniert vollständig ohne Benutzerkonto und ohne eigene Cloud-Server:
-- Ihr Lernfortschritt (beantwortete Fragen, Fehlerliste, Lesezeichen, Lernserie, Ergebnisse von Probeklausuren, gewählte Region und Sprache) wird **ausschließlich lokal** auf Ihrem Gerät gespeichert (`AsyncStorage`).
-- Wir erheben, speichern oder übertragen keine persönlichen Lern- oder Kontodaten auf eigene Server.
-- Sie können Ihren gesamten lokalen Lernfortschritt jederzeit in den App-Einstellungen unter **„Fortschritt zurücksetzen“** vollständig löschen.
+    header {
+      margin-bottom: 1.75rem;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border);
+    }
 
-### 3. Werbung über Google AdMob
-Um KlarPass kostenlos anbieten zu können, nutzt die App den Werbedienst **Google AdMob** (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland).
-Google AdMob kann zur Auslieferung, Messung und Betrugsprävention von Werbeanzeigen (Banner, Interstitials und freiwillige Rewarded-Videos) technische Informationen verarbeiten, darunter:
-- Geräte- und App-Informationen (z. B. Betriebssystem, Bildschirmgröße, Sprache, App-Version)
-- Werbe-IDs (Android Advertising ID / Apple IDFA, sofern von Ihnen erlaubt)
-- IP-Adresse (zur ungefähren Standortbestimmung und Missbrauchsprävention)
-- Interaktionsdaten mit Werbeanzeigen (z. B. Aufrufe und Klicks)
+    .badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background-color: var(--accent-soft);
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+    }
 
-Weitere Informationen zur Datenverarbeitung durch Google finden Sie unter:
-- Google Datenschutzerklärung: https://policies.google.com/privacy
-- Wie Google Daten bei Partner-Apps verwendet: https://policies.google.com/technologies/partner-sites
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.5rem, 4vw, 2rem);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
 
-### 4. Einwilligungsverwaltung (Google UMP / DSGVO) und iOS App Tracking Transparency (ATT)
-- **DSGVO / EWR (Google UMP):** Beim ersten Start der App im Europäischen Wirtschaftsraum (EWR), in Deutschland und im Vereinigten Königreich fragt die App über die **Google User Messaging Platform (UMP)** Ihre Einwilligung für personalisierte oder nicht personalisierte Werbung ab. Sie können Ihre Auswahl jederzeit in der App unter **Einstellungen → Datenschutz- & Werbeeinstellungen** ändern oder widerrufen.
-- **iOS ATT:** Auf iOS-Geräten fragt die App nach Abschluss des UMP-Dialogs zusätzlich über Apple **App Tracking Transparency (ATT)** um Erlaubnis für das Tracking über Apps und Websites hinweg. Sie können diese Berechtigung jederzeit in den iOS-Systemeinstellungen ändern.
+    .updated {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      font-style: italic;
+    }
 
-### 5. Ihre Rechte (DSGVO)
-Sie haben gemäß DSGVO das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung sowie Widerruf erteilter Einwilligungen. Da KlarPass keine eigenen Nutzerdaten auf Servern speichert, können Sie lokale App-Daten direkt in den Einstellungen löschen und Werbeeinwilligungen über **Datenschutz- & Werbeeinstellungen** anpassen. Für weitere Anfragen wenden Sie sich bitte an `contact.torqo@gmail.com`.
+    nav.lang-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin-top: 1.15rem;
+    }
 
----
+    nav.lang-nav a {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.45rem 0.9rem;
+      border: 1px solid var(--border);
+      border-radius: 0.5rem;
+      background-color: var(--surface);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
 
-## English (Privacy Policy)
+    nav.lang-nav a:hover,
+    nav.lang-nav a:focus-visible {
+      border-color: var(--accent);
+      color: var(--accent);
+      outline: none;
+    }
 
-### 1. Controller and Contact
-**KlarPass** is an independent educational study application for the German *Einbürgerungstest* / *Leben in Deutschland* exam.
-KlarPass is not affiliated with, endorsed by, or connected to the Federal Office for Migration and Refugees (BAMF) or any government entity. Official information is available at [https://www.bamf.de/](https://www.bamf.de/).
+    section.card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 0.85rem;
+      padding: clamp(1.25rem, 3.5vw, 2rem);
+      box-shadow: var(--shadow);
+      margin-bottom: 1.75rem;
+    }
 
-If you have questions regarding this Privacy Policy, please contact us at:
-**Email:** `contact.torqo@gmail.com`
+    h2 {
+      margin: 0 0 1.25rem;
+      padding-bottom: 0.65rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 1.35rem;
+      line-height: 1.3;
+    }
 
-### 2. Offline Local Storage on Your Device
-KlarPass operates without user accounts and without developer-operated backend servers:
-- Your study progress (answered questions, mistakes queue, bookmarks, study streak, mock exam history, selected region, and language preference) is stored **exclusively locally** on your device (`AsyncStorage`).
-- We do not collect, transmit, or store your personal study data on external servers.
-- You can erase all locally stored progress at any time via **Settings → Reset Progress**.
+    h3 {
+      margin: 1.5rem 0 0.55rem;
+      font-size: 1.05rem;
+      line-height: 1.4;
+    }
 
-### 3. Advertising via Google AdMob
-To keep KlarPass free to use, the app displays ads served by **Google AdMob** (Google LLC / Google Ireland Limited).
-To deliver, measure, and protect against invalid traffic for ads (banners, interstitials, and optional rewarded videos), Google AdMob may process technical data including:
-- Device and app metadata (OS version, device model, screen dimensions, language, app version)
-- Advertising identifiers (Android Advertising ID / Apple IDFA, where permitted by you)
-- IP address (used for approximate region and fraud prevention)
-- Ad performance and interaction events (impressions, clicks)
+    p {
+      margin: 0 0 0.85rem;
+    }
 
-Learn more about how Google handles data:
-- Google Privacy Policy: https://policies.google.com/privacy
-- How Google uses data from partner apps: https://policies.google.com/technologies/partner-sites
+    ul {
+      margin: 0 0 1rem;
+      padding-left: 1.35rem;
+    }
 
-### 4. Consent Management (Google UMP / GDPR) & iOS App Tracking Transparency (ATT)
-- **GDPR / EEA (Google UMP):** On first launch in the European Economic Area (EEA), Germany, and the UK, KlarPass uses **Google User Messaging Platform (UMP)** to obtain your consent preferences for personalized or non-personalized ads. You can update or withdraw your consent at any time via **Settings → Privacy & Ad Preferences**.
-- **iOS ATT:** On iOS devices, following the UMP consent step, KlarPass requests permission via Apple's **App Tracking Transparency (ATT)** framework before accessing the device advertising identifier (IDFA). You can change this permission at any time in your iOS device settings.
+    li {
+      margin-bottom: 0.45rem;
+    }
 
-### 5. Your Rights
-Under applicable privacy laws (including GDPR), you have the right to access, rectify, erase, or restrict processing of your personal data and to withdraw consent at any time. Because KlarPass stores study data strictly on your device, you can clear it in Settings and manage ad consent via **Privacy & Ad Preferences**. For additional inquiries, contact `contact.torqo@gmail.com`.
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      word-break: break-word;
+    }
+
+    a:hover,
+    a:focus-visible {
+      color: var(--accent-hover);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background-color: var(--code-bg);
+      padding: 0.12rem 0.38rem;
+      border-radius: 0.3rem;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <span class="badge">KlarPass</span>
+      <h1>Datenschutzerklärung / Privacy Policy — KlarPass</h1>
+      <p class="updated">Stand / Last updated: 2026-12-16</p>
+      <nav class="lang-nav" aria-label="Sprachauswahl / Language selection">
+        <a href="#deutsch">Deutsch (Datenschutzerklärung)</a>
+        <a href="#english">English (Privacy Policy)</a>
+      </nav>
+    </header>
+
+    <section id="deutsch" class="card" lang="de">
+      <h2>Deutsch (Datenschutzerklärung)</h2>
+
+      <h3>1. Verantwortlicher und Kontakt</h3>
+      <p>
+        <strong>KlarPass</strong> ist eine unabhängige Lern- und Prüfungsvorbereitungs-App für den
+        <em>Einbürgerungstest</em> / Test <em>Leben in Deutschland</em>.
+      </p>
+      <p>
+        KlarPass steht in keiner Verbindung zum Bundesamt für Migration und Flüchtlinge (BAMF) oder einer anderen
+        staatlichen Behörde. Offizielle Informationen finden Sie unter
+        <a href="https://www.bamf.de/" target="_blank" rel="noopener noreferrer">https://www.bamf.de/</a>.
+      </p>
+      <p>
+        Bei Fragen zum Datenschutz erreichen Sie uns unter:<br />
+        <strong>E-Mail:</strong> <a href="mailto:contact.torqo@gmail.com">contact.torqo@gmail.com</a>
+      </p>
+
+      <h3>2. Offline-Datenspeicherung auf Ihrem Gerät</h3>
+      <p>KlarPass funktioniert vollständig ohne Benutzerkonto und ohne eigene Cloud-Server:</p>
+      <ul>
+        <li>
+          Ihr Lernfortschritt (beantwortete Fragen, Fehlerliste, Lesezeichen, Lernserie, Ergebnisse von Probeklausuren,
+          gewählte Region und Sprache) wird <strong>ausschließlich lokal</strong> auf Ihrem Gerät gespeichert
+          (<code>AsyncStorage</code>).
+        </li>
+        <li>Wir erheben, speichern oder übertragen keine persönlichen Lern- oder Kontodaten auf eigene Server.</li>
+        <li>
+          Sie können Ihren gesamten lokalen Lernfortschritt jederzeit in den App-Einstellungen unter
+          <strong>„Fortschritt zurücksetzen“</strong> vollständig löschen.
+        </li>
+      </ul>
+
+      <h3>3. Werbung über Google AdMob</h3>
+      <p>
+        Um KlarPass kostenlos anbieten zu können, nutzt die App den Werbedienst <strong>Google AdMob</strong>
+        (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland).
+      </p>
+      <p>
+        Google AdMob kann zur Auslieferung, Messung und Betrugsprävention von Werbeanzeigen (Banner, Interstitials und
+        freiwillige Rewarded-Videos) technische Informationen verarbeiten, darunter:
+      </p>
+      <ul>
+        <li>Geräte- und App-Informationen (z. B. Betriebssystem, Bildschirmgröße, Sprache, App-Version)</li>
+        <li>Werbe-IDs (Android Advertising ID / Apple IDFA, sofern von Ihnen erlaubt)</li>
+        <li>IP-Adresse (zur ungefähren Standortbestimmung und Missbrauchsprävention)</li>
+        <li>Interaktionsdaten mit Werbeanzeigen (z. B. Aufrufe und Klicks)</li>
+      </ul>
+      <p>Weitere Informationen zur Datenverarbeitung durch Google finden Sie unter:</p>
+      <ul>
+        <li>
+          Google Datenschutzerklärung:
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>
+        </li>
+        <li>
+          Wie Google Daten bei Partner-Apps verwendet:
+          <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a>
+        </li>
+      </ul>
+
+      <h3>4. Einwilligungsverwaltung (Google UMP / DSGVO) und iOS App Tracking Transparency (ATT)</h3>
+      <ul>
+        <li>
+          <strong>DSGVO / EWR (Google UMP):</strong> Beim ersten Start der App im Europäischen Wirtschaftsraum (EWR), in
+          Deutschland und im Vereinigten Königreich fragt die App über die
+          <strong>Google User Messaging Platform (UMP)</strong> Ihre Einwilligung für personalisierte oder nicht
+          personalisierte Werbung ab. Sie können Ihre Auswahl jederzeit in der App unter
+          <strong>Einstellungen → Datenschutz- &amp; Werbeeinstellungen</strong> ändern oder widerrufen.
+        </li>
+        <li>
+          <strong>iOS ATT:</strong> Auf iOS-Geräten fragt die App nach Abschluss des UMP-Dialogs zusätzlich über Apple
+          <strong>App Tracking Transparency (ATT)</strong> um Erlaubnis für das Tracking über Apps und Websites hinweg.
+          Sie können diese Berechtigung jederzeit in den iOS-Systemeinstellungen ändern.
+        </li>
+      </ul>
+
+      <h3>5. Ihre Rechte (DSGVO)</h3>
+      <p>
+        Sie haben gemäß DSGVO das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung sowie
+        Widerruf erteilter Einwilligungen. Da KlarPass keine eigenen Nutzerdaten auf Servern speichert, können Sie
+        lokale App-Daten direkt in den Einstellungen löschen und Werbeeinwilligungen über
+        <strong>Datenschutz- &amp; Werbeeinstellungen</strong> anpassen. Für weitere Anfragen wenden Sie sich bitte an
+        <a href="mailto:contact.torqo@gmail.com">contact.torqo@gmail.com</a>.
+      </p>
+    </section>
+
+    <section id="english" class="card" lang="en">
+      <h2>English (Privacy Policy)</h2>
+
+      <h3>1. Controller and Contact</h3>
+      <p>
+        <strong>KlarPass</strong> is an independent educational study application for the German
+        <em>Einbürgerungstest</em> / <em>Leben in Deutschland</em> exam.
+      </p>
+      <p>
+        KlarPass is not affiliated with, endorsed by, or connected to the Federal Office for Migration and Refugees
+        (BAMF) or any government entity. Official information is available at
+        <a href="https://www.bamf.de/" target="_blank" rel="noopener noreferrer">https://www.bamf.de/</a>.
+      </p>
+      <p>
+        If you have questions regarding this Privacy Policy, please contact us at:<br />
+        <strong>Email:</strong> <a href="mailto:contact.torqo@gmail.com">contact.torqo@gmail.com</a>
+      </p>
+
+      <h3>2. Offline Local Storage on Your Device</h3>
+      <p>KlarPass operates without user accounts and without developer-operated backend servers:</p>
+      <ul>
+        <li>
+          Your study progress (answered questions, mistakes queue, bookmarks, study streak, mock exam history, selected
+          region, and language preference) is stored <strong>exclusively locally</strong> on your device
+          (<code>AsyncStorage</code>).
+        </li>
+        <li>We do not collect, transmit, or store your personal study data on external servers.</li>
+        <li>
+          You can erase all locally stored progress at any time via <strong>Settings → Reset Progress</strong>.
+        </li>
+      </ul>
+
+      <h3>3. Advertising via Google AdMob</h3>
+      <p>
+        To keep KlarPass free to use, the app displays ads served by <strong>Google AdMob</strong>
+        (Google LLC / Google Ireland Limited).
+      </p>
+      <p>
+        To deliver, measure, and protect against invalid traffic for ads (banners, interstitials, and optional rewarded
+        videos), Google AdMob may process technical data including:
+      </p>
+      <ul>
+        <li>Device and app metadata (OS version, device model, screen dimensions, language, app version)</li>
+        <li>Advertising identifiers (Android Advertising ID / Apple IDFA, where permitted by you)</li>
+        <li>IP address (used for approximate region and fraud prevention)</li>
+        <li>Ad performance and interaction events (impressions, clicks)</li>
+      </ul>
+      <p>Learn more about how Google handles data:</p>
+      <ul>
+        <li>
+          Google Privacy Policy:
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>
+        </li>
+        <li>
+          How Google uses data from partner apps:
+          <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a>
+        </li>
+      </ul>
+
+      <h3>4. Consent Management (Google UMP / GDPR) &amp; iOS App Tracking Transparency (ATT)</h3>
+      <ul>
+        <li>
+          <strong>GDPR / EEA (Google UMP):</strong> On first launch in the European Economic Area (EEA), Germany, and
+          the UK, KlarPass uses <strong>Google User Messaging Platform (UMP)</strong> to obtain your consent preferences
+          for personalized or non-personalized ads. You can update or withdraw your consent at any time via
+          <strong>Settings → Privacy &amp; Ad Preferences</strong>.
+        </li>
+        <li>
+          <strong>iOS ATT:</strong> On iOS devices, following the UMP consent step, KlarPass requests permission via
+          Apple's <strong>App Tracking Transparency (ATT)</strong> framework before accessing the device advertising
+          identifier (IDFA). You can change this permission at any time in your iOS device settings.
+        </li>
+      </ul>
+
+      <h3>5. Your Rights</h3>
+      <p>
+        Under applicable privacy laws (including GDPR), you have the right to access, rectify, erase, or restrict
+        processing of your personal data and to withdraw consent at any time. Because KlarPass stores study data strictly
+        on your device, you can clear it in Settings and manage ad consent via
+        <strong>Privacy &amp; Ad Preferences</strong>. For additional inquiries, contact
+        <a href="mailto:contact.torqo@gmail.com">contact.torqo@gmail.com</a>.
+      </p>
+    </section>
+
+    <footer>
+      <p>KlarPass — Unabhängige Prüfungsvorbereitung / Independent Exam Preparation</p>
+    </footer>
+  </main>
+</body>
+</html>
